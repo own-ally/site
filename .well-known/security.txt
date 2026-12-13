@@ -1,0 +1,4 @@
+Contact: mailto:ally@ownally.com
+Expires: 2027-06-13T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://ownally.com/.well-known/security.txt
