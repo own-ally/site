@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cc4ff"/><stop offset="1" stop-color="#b69cff"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#0f1115"/><path d="M32 12 14 52h9l3.6-9h14.8l3.6 9h9L32 12Zm0 15.5L38.2 36H25.8L32 27.5Z" fill="url(#g)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Ally">
+  <title>Ally</title>
+  <rect width="32" height="32" rx="6" fill="#0066CC"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M16 6 L26 26 H21.2 L19.1 21.2 H12.9 L10.8 26 H6 L16 6 Z M16 12.2 L18.15 17.2 H13.85 Z"/>
+</svg>
