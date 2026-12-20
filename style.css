@@ -1,19 +1,22 @@
-:root{--bg:#0f1115;--card:#171a21;--ink:#e8eaee;--mute:#9aa3b2;--line:#262b36;--accent:#7cc4ff;--accent2:#b69cff}
-@media (prefers-color-scheme:light){:root{--bg:#f6f7f9;--card:#fff;--ink:#14171c;--mute:#566074;--line:#e2e6ed;--accent:#0b6fc2;--accent2:#6b46c1}}
+/* Round 6 (Dec 15): navy #050D25, cyan #22B7FD to blue #4B7BFF to violet #8B5CF6. */
+:root{--bg:#050D25;--card:#0C1838;--ink:#F3F7FF;--mute:#A8B6D0;--line:#1C2C55;--accent:#22B7FD;--accent2:#4B7BFF;--accent3:#8B5CF6;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 a{color:var(--accent);text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 .wrap{max-width:860px;margin:0 auto;padding:0 22px}
-header.site{padding:22px 0;border-bottom:1px solid var(--line)}
+header.site{padding:18px 0;border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:700;letter-spacing:.32em;text-transform:uppercase;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:30px;display:block}
 nav a{margin-left:20px;color:var(--mute);text-decoration:none;font-size:.95rem}
 nav a:hover{color:var(--ink)}
-.hero{padding:76px 0 40px}
+.hero{padding:72px 0 36px}
+.motto{margin:0 0 14px;font-size:1.05rem;letter-spacing:.01em;color:var(--mute)}
+.motto strong{font-weight:700;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero h1{font-size:clamp(2.1rem,5.2vw,3.3rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.02em}
-.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{font-size:1.18rem;color:var(--mute);max-width:640px;margin:0}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:34px 0 8px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
