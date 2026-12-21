@@ -17,51 +17,94 @@
 </header>
 <main class="wrap"><article>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: December 13, 2026</p>
+<p class="meta">Effective and last updated: December 21, 2026</p>
 
-<p>Ally (&ldquo;Ally&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a private, invitation-only AI assistant system that runs on a computer in a home. This policy explains what information it handles, why, and the choices you have. The short version: Ally keeps your information on its own device, uses it only to run the service for you, and never sells it or uses it for advertising.</p>
+<p>Ally (&ldquo;Ally&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a private, invitation-only AI assistant system that runs on hardware in a home and is operated by that household. This policy explains what information Ally handles, why, where it is kept, and the choices you have. The short version: Ally keeps your information on the household&rsquo;s own hardware, uses it only to run the service for you, never sells it or uses it for advertising, and never uses it to train AI models.</p>
+
+<h2>Where Ally runs</h2>
+<p>Ally is made up of four parts, all covered by this policy:</p>
+<ul>
+<li><strong>ownally.com</strong> &ndash; this public information site, which describes Ally and hosts this policy and the terms of service.</li>
+<li><strong>auth.ownally.com</strong> &ndash; Ally&rsquo;s single sign-on service, which checks who you are (with a passkey, Google or Microsoft) and keeps you signed in across the Ally apps.</li>
+<li><strong>ally.ownally.com</strong> &ndash; Ally Chat, the chat app for conversations with Ally&rsquo;s AI models.</li>
+<li><strong>bot.ownally.com</strong> &ndash; Ally Bot, where household members use bots, routines, files and optional plugins and connectors, including the optional Google and Microsoft mail and calendar connections described below.</li>
+</ul>
 
 <h2>Information Ally handles</h2>
 <ul>
-<li><strong>Account information.</strong> Your name, email address, the groups you belong to (for example adult or child), and the sign-in methods you set up &ndash; passkeys, or a link to your Google or Microsoft account.</li>
-<li><strong>Information received from Google.</strong> If you choose Sign in with Google, Google shares your name, email address and profile identifier with Ally. Ally requests only these basic sign-in scopes (openid, email and profile). It does not request access to Gmail, Google Drive, Calendar, Contacts or any other Google service.</li>
-<li><strong>Information received from Microsoft.</strong> If you choose Sign in with Microsoft, Microsoft shares your name and email address in the same way.</li>
+<li><strong>Account information.</strong> Your name, email address, the groups and role you belong to (for example owner, parent, adult or child), and the sign-in methods you set up &ndash; passkeys, or a link to your Google or Microsoft account.</li>
+<li><strong>Sign-in information from Google.</strong> If you choose Sign in with Google, Google shares your name, email address and profile identifier with Ally. For sign-in, Ally requests only the basic sign-in scopes <em>openid</em>, <em>email</em> and <em>profile</em>. Signing in does not give Ally access to your Gmail or Google Calendar.</li>
+<li><strong>Sign-in information from Microsoft.</strong> If you choose Sign in with Microsoft, Microsoft shares your name and email address in the same way, only to sign you in.</li>
+<li><strong>Connected Google and Microsoft accounts (optional).</strong> If you choose to connect Gmail and Google Calendar, or Outlook Mail and Calendar, in Ally Bot, Ally accesses the mail and calendar data you authorized. See &ldquo;Optional Google and Microsoft connections&rdquo; below.</li>
 <li><strong>Your content.</strong> Messages you type to Ally Chat or Ally Bot, the replies, files you give it, and any notes or memory you ask it to keep.</li>
 <li><strong>Security records.</strong> Sign-in times, and a coarse description of the device and network you used (for example browser, operating system and a shortened network address), so Ally can email you when a new device signs in.</li>
 </ul>
 
+<h2>Sign-in and account identity</h2>
+<p>Ally uses the sign-in scopes <em>openid</em>, <em>email</em> and <em>profile</em> only to authenticate you, to identify your household account, and to keep each person&rsquo;s sessions, role and content separate from everyone else&rsquo;s. Your role (for example parent, adult or child) decides which features and settings are available to you. Sign-in information is not used for anything else.</p>
+
+<h2>Optional Google and Microsoft connections</h2>
+<p>Ally Bot offers optional connections to <strong>Google (Gmail and Google Calendar)</strong> and <strong>Microsoft (Outlook Mail and Calendar)</strong>. These are separate from signing in.</p>
+<ul>
+<li><strong>Opt-in and per person.</strong> Connections are never turned on by default. Each household member connects only their own Google or Microsoft account, from Ally Bot&rsquo;s Plugins &amp; Connectors settings, and approves the access on Google&rsquo;s or Microsoft&rsquo;s own consent screen. One person&rsquo;s connection is never used for another person.</li>
+<li><strong>Children.</strong> A child account cannot change its own connector settings. A parent or the household owner decides, with a per-child setting, whether a connection is available to that child at all. Any change a child&rsquo;s bot would make to a connected account needs approval first.</li>
+<li><strong>What Ally can access.</strong> Only what you authorize on the consent screen:
+  <ul>
+  <li><strong>Google:</strong> read your Gmail messages, create drafts, send email, and read, create and update Google Calendar events (plus your basic Google account identity, to show which account is connected).</li>
+  <li><strong>Microsoft:</strong> read your Outlook mail, send mail, and read, create and update Outlook calendar events (plus your basic Microsoft profile, to show which account is connected).</li>
+  </ul>
+</li>
+<li><strong>Why it is used.</strong> Only to carry out your own explicit requests in Ally Bot and the routines you set up yourself &ndash; for example, to summarize recent email, draft a reply, or check or add a calendar event. Ally does not read your mail or calendar for any other purpose.</li>
+<li><strong>Confirmation before changes.</strong> Sending an email always needs your confirmation first. Creating drafts and creating or changing calendar events ask for your confirmation by default; an adult can choose to confirm only sends. Changes that follow content from outside sources, and any change on a child account, always need confirmation.</li>
+<li><strong>Where it is kept.</strong> Connection tokens are encrypted (AES-256-GCM, with the encryption key protected by Windows) and stored on the household&rsquo;s Ally hardware, separately for each person. Mail and calendar content is fetched when needed to answer your request and may appear in your own Ally Bot conversation history, which is kept on the same hardware and visible only to you.</li>
+<li><strong>What never happens.</strong> Ally does not sell Google or Microsoft user data, share it with data brokers or advertisers, use it for advertising, or use it to train or improve AI models, including general-purpose or generalized AI or machine-learning models. People do not read this data except with your consent, for security purposes, to comply with applicable law, or where the data has been aggregated and anonymized for internal operations.</li>
+</ul>
+
+<h2>Google API Services User Data Policy (Limited Use)</h2>
+<p>Ally&rsquo;s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>Information received from Google, whether through sign-in or through an optional Gmail or Google Calendar connection, is used only to provide and improve the user-facing features you asked for, such as signing you in and handling your own mail and calendar requests. It is not transferred to others except as necessary to provide or improve those features, with your consent, for security purposes, or to comply with applicable law. It is not used for serving advertisements. It is not used to train AI models. It is not read by people except with your consent, for security purposes, to comply with applicable law, or when the data is aggregated and anonymized and used for internal operations.</p>
+
 <h2>How information is used</h2>
 <ul>
 <li>To sign you in, tell accounts apart and keep each person&rsquo;s content separate.</li>
-<li>To answer your requests using AI models that run on the device.</li>
+<li>To answer your requests using AI models, which normally run on the Ally device. Some requests may be answered by an outside AI provider through Ally&rsquo;s optional free-tier service. Requests that involve your files or a child&rsquo;s account, and the steps where Ally works through tool results such as mail or calendar data, are handled on the device.</li>
+<li>To carry out your requests and routines with connections you chose to set up.</li>
 <li>To send you account and security emails, such as password-reset links and new-device sign-in notices.</li>
 <li>To keep the system secure, working and backed up.</li>
 </ul>
-<p>Ally&rsquo;s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Information from Google is used only to provide and improve the sign-in function described above. It is not transferred to others except as needed to run that function or comply with law, not used for advertising, and not read by people except with your consent, for security or abuse investigation, or as required by law. It is not used to train AI models.</p>
 
 <h2>Where information is stored</h2>
-<p>Accounts, chats, notes, memory and backups are stored on the Ally device and on removable backup drives kept by the owner. The AI models that answer you run locally.</p>
+<p>Accounts, chats, notes, memory, connection tokens and backups are stored on the Ally device and on removable backup drives kept by the household. Ally is self-hosted by the household; there is no Ally company server that holds your data.</p>
 
 <h2>Service providers</h2>
 <p>A few outside services help Ally work. They receive only what is needed for their job:</p>
 <ul>
-<li><strong>Google and Microsoft</strong>, only if you choose to sign in with them.</li>
+<li><strong>Google and Microsoft</strong>, if you choose to sign in with them, and when you connect your mail and calendar and Ally Bot talks to those services on your behalf.</li>
 <li><strong>Cloudflare</strong>, which carries the encrypted web traffic between your browser and the Ally device at ownally.com and filters unwanted traffic. It handles connection details such as your network address while passing requests through, and does not store your chats.</li>
-<li><strong>Tailscale</strong>, which provides the private encrypted network the owner uses to administer Ally. It does not see the content of your chats.</li>
+<li><strong>Tailscale</strong>, which provides the private encrypted network the household uses to administer Ally. It does not see the content of your chats.</li>
 <li><strong>Resend</strong>, an email delivery service, which handles the account and security emails Ally sends you (your email address and the message).</li>
 <li><strong>Web search providers</strong>, only when you ask Ally to look something up online. The search words, but not your account details, are sent to the search service.</li>
+<li><strong>Outside AI providers</strong>, only for requests that Ally&rsquo;s optional free-tier service sends to them, as described above. Requests involving files or child accounts, and the steps where Ally works through tool results, are not sent to them.</li>
 <li><strong>Our domain and email-forwarding provider</strong>, which handles mail sent to the ownally.com addresses.</li>
 </ul>
 <p>We do not sell your information, share it for advertising, or give it to data brokers.</p>
 
 <h2>Retention and deletion</h2>
-<p>Information is kept while your account is active. You can ask for your account, chats and notes to be deleted, or for a copy of them, by emailing <a href="mailto:ally@ownally.com">ally@ownally.com</a>. Deleted information may remain in backups for a limited time until they are rotated out. You can also revoke Ally&rsquo;s access to your Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>Information is kept while your account is active. A connection&rsquo;s tokens are kept until you disconnect it or your account is removed. Disconnecting a connection in Ally Bot deletes its stored tokens right away. You can ask for your account, chats, notes and any stored data from connected accounts to be deleted, or for a copy of them, by emailing <a href="mailto:ally@ownally.com">ally@ownally.com</a>. Deleted information may remain in backups for a limited time until they are rotated out.</p>
+
+<h2>Disconnecting and revoking access</h2>
+<p>You can disconnect a Google or Microsoft connection at any time in Ally Bot, under Plugins &amp; Connectors. You can also remove Ally&rsquo;s access directly from your account:</p>
+<ul>
+<li>Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></li>
+<li>Microsoft: <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a></li>
+</ul>
+<p>After access is removed, Ally Bot can no longer reach that mail or calendar until you connect it again.</p>
 
 <h2>Children</h2>
-<p>Ally is a family system. Children have accounts only because the home&rsquo;s owner, who is their parent or guardian, created them or approved them. Child accounts use a more cautious setup, and the owner can review and delete a child&rsquo;s information. Ally does not knowingly collect information from children outside of that arrangement and is not offered to the public.</p>
+<p>Ally is a family system. Children have accounts only because the household&rsquo;s owner, who is their parent or guardian, created them or approved them. Child accounts use a more cautious setup: connectors are controlled by a parent, changes need approval, and children&rsquo;s requests are not sent to outside AI providers. The owner can review and delete a child&rsquo;s information. Ally does not knowingly collect information from children outside of that arrangement and is not offered to the public.</p>
 
 <h2>Security</h2>
-<p>Ally uses passkeys, encrypted connections, restricted access to its files, and regular backups. No system is perfectly secure, but we work to keep your information protected and to fix problems quickly.</p>
+<p>Ally uses passkeys, encrypted connections, per-person separation of data, encrypted storage for connection tokens, restricted access to its files, and regular backups. No system is perfectly secure, but we work to keep your information protected and to fix problems quickly.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the date above will be updated. If a change affects how your information is used, we will tell account holders before it takes effect.</p>
