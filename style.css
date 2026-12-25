@@ -8,6 +8,7 @@
   --faint: #8FA0C0;
   --line: rgba(140, 185, 255, .16);
   --line-strong: rgba(140, 185, 255, .28);
+  --line-control: #90A0BE;
   --accent: #22B7FD;
   --accent2: #4B7BFF;
   --accent3: #8B5CF6;
@@ -193,9 +194,9 @@ header.site {
 .btn-secondary {
   color: var(--ink);
   background: rgba(255, 255, 255, .04);
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--line-control);
 }
-.btn-secondary:hover { color: #fff; background: rgba(255, 255, 255, .09); border-color: rgba(168, 205, 255, .45); transform: translateY(-1px); }
+.btn-secondary:hover { color: #fff; background: rgba(255, 255, 255, .09); border-color: #A8B6D0; transform: translateY(-1px); }
 .hero-meta { margin: 0; font-size: .88rem; color: var(--faint); }
 
 /* Hero side panel */
