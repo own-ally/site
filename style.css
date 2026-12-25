@@ -380,9 +380,21 @@ article strong { color: var(--ink); }
   .wrap { padding: 0 18px; }
   .header-inner { min-height: 60px; gap: 10px; }
   .nav { gap: 4px; }
-  .nav a { padding: 0 8px; font-size: .86rem; min-height: 40px; }
+  .nav a { padding: 0 8px; font-size: .86rem; min-height: 44px; }
   .nav a[href*="#privacy"] { display: none; }
   .nav a.nav-cta { margin-left: 2px; padding: 0 12px; }
+  .brand,
+  .nav a,
+  .footer-links a,
+  .card-link {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .footer-links a,
+  .card-link {
+    display: inline-flex;
+    align-items: center;
+  }
   .hero-section { padding: 40px 0 28px; }
   .hero-actions { flex-direction: column; }
   .hero-actions .btn { width: 100%; }
