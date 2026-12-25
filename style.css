@@ -149,10 +149,7 @@ header.site {
   color: var(--ink);
 }
 .hero-copy h1 span {
-  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent3));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--ink);
 }
 .hero-lead {
   font-size: 1.08rem;
