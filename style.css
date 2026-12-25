@@ -408,3 +408,16 @@ article strong { color: var(--ink); }
   .pillar-grid { grid-template-columns: 1fr; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .btn-primary:hover,
+  .btn-secondary:hover,
+  .feature-card:hover {
+    transform: none;
+  }
+}
