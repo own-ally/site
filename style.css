@@ -97,6 +97,7 @@ header.site {
   text-decoration: none;
   font-size: .93rem;
   font-weight: 500;
+  white-space: nowrap;
   transition: color .15s ease, background .15s ease;
 }
 .nav a:hover { color: var(--ink); background: rgba(255, 255, 255, .05); }
@@ -378,8 +379,14 @@ article strong { color: var(--ink); }
 }
 @media (max-width: 640px) {
   .wrap { padding: 0 18px; }
-  .header-inner { min-height: 60px; gap: 10px; }
-  .nav { gap: 4px; }
+  .header-inner {
+    min-height: 60px;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .nav { gap: 4px; width: 100%; }
   .nav a { padding: 0 8px; font-size: .86rem; min-height: 44px; }
   .nav a.nav-cta { margin-left: 2px; padding: 0 12px; }
   .brand,
