@@ -381,7 +381,6 @@ article strong { color: var(--ink); }
   .header-inner { min-height: 60px; gap: 10px; }
   .nav { gap: 4px; }
   .nav a { padding: 0 8px; font-size: .86rem; min-height: 44px; }
-  .nav a[href*="#privacy"] { display: none; }
   .nav a.nav-cta { margin-left: 2px; padding: 0 12px; }
   .brand,
   .nav a,
